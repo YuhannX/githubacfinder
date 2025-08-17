@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+
+        }
+
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gradient-to-br from-blue-50 to-blue-200 font-sans min-h-screen flex items-center justify-center p-6">
+
+    <div class="w-full max-w-3xl">
+        <!-- Header -->
+        <div class="text-center mb-10">
+            <h1 class="text-4xl font-bold text-gray-900">GitHub User Search</h1>
+            <p class="text-gray-700 mt-2">Find details of any GitHub user instantly</p>
+        </div>
+
+        <!-- Search Box -->
+        <div class="bg-white shadow-xl rounded-2xl p-6 flex items-center gap-4">
+            <input id="username-input" type="text" placeholder="Enter GitHub username..."
+                class="flex-1 border border-gray-300 rounded-xl px-4 py-3 text-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none">
+            <button id="search-btn"
+                class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-xl transition-all shadow-md">
+                Search
+            </button>
+        </div>
+
+        <!-- User Profile Card (Pre-filled with dummy data) -->
+        <div class="mt-10 bg-white shadow-lg rounded-2xl p-8" id="user-card">
+            
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-16 text-center text-gray-600 text-sm">
+            <p>Made with ❤️ using Tailwind CSS | © 2025 GitHub User Search</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+
+
+
+</html>
